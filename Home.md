@@ -7,3 +7,4 @@ We will use the GitHub wiki for our documentation.
 **Getting started:**
 
 * [Getting started with GitHub](https://github.com/donydony2009/IP-Gamification/wiki/Get-and-use-GitHub-App)
+* [Getting started with Producteev](https://github.com/donydony2009/IP-Gamification/wiki/Getting-started-with-Producteev)
