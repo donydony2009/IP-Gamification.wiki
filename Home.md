@@ -11,3 +11,5 @@ We will use the GitHub wiki for our documentation.
 * [Writing documentation (tips/tricks)](https://github.com/donydony2009/IP-Gamification/wiki/Writing-documentation-(tips-tricks))
 
 **Design:**
+
+* [Database Design](https://github.com/donydony2009/IP-Gamification/wiki/Database-Design)
