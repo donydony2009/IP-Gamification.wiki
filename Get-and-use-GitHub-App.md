@@ -14,4 +14,5 @@ First of all I have to mention I will only cover how to use the GitHub Applicati
 
 1. You do all the modifications you want over your local folder.
 2. To submit your changes you can just to changes tab on the GitHub App. Fill the fields and then press Commit to master.
+
 ````I am not sure what it will happen when 2 people modify the same file. We should really test this to make sure nothing will break. Normally there should be some merging going on but we have to test it.````
