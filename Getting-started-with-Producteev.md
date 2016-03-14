@@ -15,7 +15,7 @@ There are 4 main cases for creating a task
 * There is an issue/feature missing on something done by someone else and you don't want to mess with his/her code. You should create a task and assign it to that person. Also try to put a good label for it. For example if it's a bug put the **bug** label
 * There is a requirement from college to do something. Please post those with a due to date assigned to it and maybe in the comments put the exact hour of that deadline.
 
-### What tasks can I take?**
+### What tasks can I take?
 
 You can take any task with the Unassigned label or just create a task if there isn't already one. 
 Now for task priority we should all have equal rights in choosing them and we will use simple communication if we want a task already owned by someone else. 
