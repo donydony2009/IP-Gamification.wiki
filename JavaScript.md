@@ -33,7 +33,7 @@ outdated and sometimes downright crazy, but there's no easy way out(put the gun 
 
 First of all, you have to understand that there are several implementations of JavaScript available. The most important are:
 ##  JavaScript browser engines
-- this is the JavaScript that runs on the client side(your browser) of the web and programs the behaviour of web pages. It can be implemented in your web pages in several ways, such as:
+This is the JavaScript that runs on the client side(your browser) of the web and programs the behaviour of web pages. It can be implemented in your web pages in several ways, such as:
 1.  `<script src="*source*"></script> `
 This method allows you to reference an external JS
 resource through a URL. The script is executed from the top to the bottom when the HTML parser reaches it. Don't give me a dumb look, you have no idea how many people seem to have a problem grasping that concept. Don't try to be a clever cunt by mentioning onload events, either, because the above still applies.
