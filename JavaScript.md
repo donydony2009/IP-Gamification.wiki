@@ -7,10 +7,13 @@ Now, you could call me a bitter ass cunt, and you might as well be right, but tr
 You know the sane "==" equality comparison operator from decent programming languages such as C# or Java? Yeah, it might take some time to wrap your head around the "comparing values" and "comparing references" concepts, but that's a walk
 in the park compared to the craziness of "==".
 You see, instead of using some well-defined concepts for comparison, the "==" operator does some arcane conversions beforehand(it'd take a large wall of text to explain all of them, check out http://www.ecma-international.org/ecma-262/5.1/#sec-11.9.3 if you have suicidal tendencies), resulting in the following expressions all returning true:
+
  true == 1
  true == "1"
 "1,6" == [1, 6] // Seriously, what the fuck, man.
-Protip: In order not to look like a retard by actually creating a new HTML page and typing your JS shit there, you can type all the crap above in the JS interpreter console of most modern browsers by opening the browser(no shit, Sherlock), pressing F12 and selecting the "Console" tab.
+
+**Protip**: In order not to look like a retard by actually creating a new HTML page and typing your JS shit there, you can type all the crap above in the JS interpreter console of most modern browsers by opening the browser(no shit, Sherlock), pressing F12 and selecting the "Console" tab.
+
 As a rule of thumb, ALWAYS USE "===" FOR COMPARISONS. ALWAYS USE "===" FOR COMPARISONS. WHOM DO YOU ALWAYS USE FOR COMPARISONS? YEAH, THAT'S RIGHT, "==="! Seriously, it works like the "==" in a normal language and will
 drastically reduce the number of bugs in your code.
 
@@ -64,12 +67,18 @@ _Example:_
 Don't confuse this var with the one in C# because they have nothing in common.
 Before I continue, let me introduce scoping. Scoping is...ugh, it's basically where the declaration of your variable is valid in your code. Outside that scope, any variables within it are no longer accessible.
 Most modern programming languages have block scope, but JS has function scope(I didn't lie when I said that this language was fucked up). What does that mean? We can basically define two types of variables:
+
 1. **Global variables** are the variables not declared in any function. These are attached to the global object(the window object for the client-side JS, and I frankly have no fucking clue about how it works in Node.JS). These are visible in all
 functions and scripts in your current object.
+
 2. **Local variables** are the variables declared in the body of a function. These are attached to the function object(yes, all functions are objects in JS, and first-class at that, which is quite a powerful thing). Moreover, the declarations are all moved(hoisted if you want to sound smart) to the top of the function. Don't believe me?
+
 Type `var t = function(){ q = 4; var q; console.log(q); }; t();` in a JS console. It won't give you an error, or anything, and will actually print 4.
+
 Now, if you type, `var t = function(){ q = 4; var q = 3; console.log(q); }; t();` it will print 3. I did say declaration, not initialization, didn't I?
+
 The lifetime of local variables is: first, the variable is created and once the function exits, the variable is collected. Shit easy, right? Well, combined with the fact that functions are first-class(as in you can do anything with them, including declaring functions within other functions, passing them as arguments, returning them as values of another function, storing them in objects, etc), this concept creates what those glass-wearing CS nerds call closures.
+
 _Example of a closure:_
 `function makeAdder(x) {`
  `return function(y) {`
@@ -81,19 +90,25 @@ _Example of a closure:_
 `//11`
 `addFive(7);`
 `//12`
-Truth be told, this code is quite hard to understand if you haven't worked with JS before, so let me explain it to you: when you call makeAdder(5), you basically trap the x = 5 within it, and return the second function. The x within the second function in the addFive context is forever bound to 5, and calling _addFive(anyNumber)_ will basically call _function(anyNumber){ return 5 + anyNumber; }_.
+
+Truth be told, this code is quite hard to understand if you haven't worked with JS before, so let me explain it to you: when you call _makeAdder(5)_, you basically trap the x = 5 within it, and return the second function. The x within the second function in the _addFive_ context is forever bound to 5, and calling `addFive(anyNumber)` will basically call `function(anyNumber){ return 5 + anyNumber; }`.
+
 You should experiment with these things, because they're fairly cool, I guess.
 An important thing to keep in mind in JS is not to pollute the global namespace(the window object) with useless crap, as in don't declare global variables unless you have to. You'll thank me later. To simply this, let me introduce you the concept of self-executing anonymous functions.
+
 The syntax is:
 `(function(){`
 `//Code goes here`
 `})();`
 
 ##  Data types
+
 The code in the function is executed immediately, and thanks to the function scope any
 variables are local and not exposed to the global namespace.
 JavaScript has the following data types:
+
 • String - A string of text enclosed in simple or double quotes.
+
 • Number - A number. JS doesn't distinguish between singed and unsigned integer types, or even between integers and floating point decimals, which fucking sucks. Like, methhead whore level of sucking, forcing people to implement crazy shit such as the following functions to check if numbers are integers or floats:
 `function isFloat(n) {`
  `return n === +n && n !== (n|0); // Typical fucking...`
@@ -101,9 +116,13 @@ JavaScript has the following data types:
 `function isInteger(n) {`
  `return n === +n && n === (n|0); //..JS code`
 `}`
+
 • Boolean - true or false, without quotes
+
 • Array - a data structure defined as _[value1, value2, value3, ...]_
+
 • Object - Everything, including the data types above, but custom ones are defined as _{ 'key1': value1, 'key2': value2, 'key3': value3 }_
+
 The values above can be anything(including functions, keep this in mind!).
 
 The operators, control flows, loops, etc. are similar to the ones in C-looking languages, but with their own twisted quirks that will drive you bananas(check https://developer.mozilla.org/enUS/docs/Web/JavaScript/Guide/Expressions_and_Operators for more info).
@@ -116,5 +135,7 @@ normally but also behave like objects with their own properties which might be a
 objects to other functions. Functions themselves can return other functions, arrays can
 contain functions, and all that crap. It's a way of programming far more abstract than what
 you're used to in C# and Java, and exercises are vital.
+
 Inglourious Basterds. Watch it.
+
 ↓ ÜBERRASCHUNG ↓ 
