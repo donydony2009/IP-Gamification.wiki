@@ -9,7 +9,9 @@ in the park compared to the craziness of "==".
 You see, instead of using some well-defined concepts for comparison, the "==" operator does some arcane conversions beforehand(it'd take a large wall of text to explain all of them, check out http://www.ecma-international.org/ecma-262/5.1/#sec-11.9.3 if you have suicidal tendencies), resulting in the following expressions all returning true:
 
  true == 1
+
  true == "1"
+
 "1,6" == [1, 6] // Seriously, what the fuck, man.
 
 **Protip**: In order not to look like a retard by actually creating a new HTML page and typing your JS shit there, you can type all the crap above in the JS interpreter console of most modern browsers by opening the browser(no shit, Sherlock), pressing F12 and selecting the "Console" tab.
@@ -60,8 +62,11 @@ Now that you know where you can actually use JS, let's learn a few things about 
 ## Variable declaration 
 I seriously hope you know what a variable is. Good. JavaScript is a dynamically typed language which, in layman's terms, means that you can store anything into anything. You can declare a variable with var keyword.
 _Example:_
+
 `var data = 1;`
+
 `data = "Now it's a string";`
+
 `data = new GiantClock(15, 30) //A convenient GiantClock to satisfy your timely needs with a constructor that takes two arguments: hour and minute.`
 
 Don't confuse this var with the one in C# because they have nothing in common.
@@ -80,14 +85,22 @@ Now, if you type, `var t = function(){ q = 4; var q = 3; console.log(q); }; t();
 The lifetime of local variables is: first, the variable is created and once the function exits, the variable is collected. Shit easy, right? Well, combined with the fact that functions are first-class(as in you can do anything with them, including declaring functions within other functions, passing them as arguments, returning them as values of another function, storing them in objects, etc), this concept creates what those glass-wearing CS nerds call closures.
 
 _Example of a closure:_
+
 `function makeAdder(x) {`
+
  `return function(y) {`
+
  `return x + y;`
+
  `};`
+
 `};`
+
 `var addFive = makeAdder(5);`
+
 `addFive(6);`
 `//11`
+
 `addFive(7);` `
 `//12`
 
@@ -97,9 +110,13 @@ You should experiment with these things, because they're fairly cool, I guess.
 An important thing to keep in mind in JS is not to pollute the global namespace(the window object) with useless crap, as in don't declare global variables unless you have to. You'll thank me later. To simply this, let me introduce you the concept of self-executing anonymous functions.
 
 The syntax is:
+
 `(function(){`
+
 `//Code goes here`
+
 `})();`
+
 
 ##  Data types
 
@@ -111,11 +128,17 @@ JavaScript has the following data types:
 
 • Number - A number. JS doesn't distinguish between singed and unsigned integer types, or even between integers and floating point decimals, which fucking sucks. Like, methhead whore level of sucking, forcing people to implement crazy shit such as the following functions to check if numbers are integers or floats:
 `function isFloat(n) {`
+
  `return n === +n && n !== (n|0); // Typical fucking...`
+
 `}`
+
 `function isInteger(n) {`
+
  `return n === +n && n === (n|0); //..JS code`
+
 `}`
+
 
 • Boolean - true or false, without quotes
 
