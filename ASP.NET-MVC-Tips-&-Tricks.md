@@ -15,5 +15,3 @@ Reduce the amount of data (CSS & JavaScript) sent across the network using Bundl
 
 Bundling = merging all CSS/JavaScript files into one => reduce number of requests to the server
 Minification = removing blank spaces between words and files
-
-3. 
