@@ -15,3 +15,9 @@ Reduce the amount of data (CSS & JavaScript) sent across the network using Bundl
 
 Bundling = merging all CSS/JavaScript files into one => reduce number of requests to the server
 Minification = removing blank spaces between words and files
+
+# 4. Official - Learn About ASP.NET MVC
+[Learn About ASP.NET MVC](http://www.asp.net/mvc)
+
+# 5. Another set of ASP.NET MVC (4) tips
+[Another set of ASP.NET MVC (4) tips](http://www.codeproject.com/Articles/635324/Another-set-of-ASP-NET-MVC-tips)
