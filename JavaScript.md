@@ -24,7 +24,8 @@ becomes +true and the "+" converts it to the numeric value, which is 1.
 
 ## 3. Object Oriented Programming? More like Object Disoriented Programming
 This is when you might disagree with me and call the prototype-oriented approach of JavaScript different instead of bad. Well, a penile object attached to your chair makes it pretty different too, but that doesn't mean it's good. If it was that great, they wouldn't be adding class constructs as syntactic sugar in ES6.
-Why should you learn it?
+
+**Why should you learn it?**
 The same reason you're rotting away in that chair and grinding a third of your day away by typing incomprehensible shit on a keyboard instead of dating some cute chick(or man, because who am I to question your sexuality). You have to. It's ugly,
 outdated and sometimes downright crazy, but there's no easy way out(put the gun down, buddy, we ain't done with you). At best, the alternatives(CoffeeScript and the like) all compile to JS, and not knowing its basics puts you at a major disadvantage.
 
