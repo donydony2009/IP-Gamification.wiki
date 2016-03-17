@@ -88,7 +88,7 @@ _Example of a closure:_
 `var addFive = makeAdder(5);`
 `addFive(6);`
 `//11`
-`addFive(7);`
+`addFive(7);` `
 `//12`
 
 Truth be told, this code is quite hard to understand if you haven't worked with JS before, so let me explain it to you: when you call _makeAdder(5)_, you basically trap the x = 5 within it, and return the second function. The x within the second function in the _addFive_ context is forever bound to 5, and calling `addFive(anyNumber)` will basically call `function(anyNumber){ return 5 + anyNumber; }`.
