@@ -37,12 +37,12 @@ First of all, you have to understand that there are several implementations of J
 1. ** `<script src="*source*"></script> `**
 This method allows you to reference an external JS
 resource through a URL. The script is executed from the top to the bottom when the HTML parser reaches it. Don't give me a dumb look, you have no idea how many people seem to have a problem grasping that concept. Don't try to be a clever cunt by mentioning onload events, either, because the above still applies.
-2. ** _<script>*code*</script>_ **
+2. ** `<script>*code*</script> `**
 Same as above, but the code is written locally, directly in the code of the webpage.
 3. ** Dynamically in the DOM** 
 This method uses a JS script to inject a <script> element dynamically in the DOM. It's what Google Analytics API does, and you'll probably never use it, but it's good to know how it works anyway.
 4. ** On event attributes of the elements in your webpage** 
-For example, `**<button onclick="alert('Yay')">Button</button>**`. I'm only introducing this to you because it's still used in web sites older than your grandma. Don't use it yourself.
+For example, **`<button onclick="alert('Yay')">Button</button>`**. I'm only introducing this to you because it's still used in web sites older than your grandma. Don't use it yourself.
 ## 2. Node.JS 
 - basically, server-side JavaScript. 
 The idea behind it is pretty clever: functions that are called when certain things happen. In other words, events. Unfortunately, to write clear, modular and testable JS requires advanced knowledge of the language. If
