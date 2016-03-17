@@ -34,14 +34,14 @@ outdated and sometimes downright crazy, but there's no easy way out(put the gun 
 First of all, you have to understand that there are several implementations of JavaScript available. The most important are:
 ## 1. JavaScript browser engines
 - this is the JavaScript that runs on the client side(your browser) of the web and programs the behaviour of web pages. It can be implemented in your web pages in several ways, such as:
-**1. <script src="*source*"></script> **
+** 1. <script src="*source*"></script> **
 This method allows you to reference an external JS
 resource through a URL. The script is executed from the top to the bottom when the HTML parser reaches it. Don't give me a dumb look, you have no idea how many people seem to have a problem grasping that concept. Don't try to be a clever cunt by mentioning onload events, either, because the above still applies.
-**2. <script>*code*</script> **
+** 2. <script>*code*</script> **
 Same as above, but the code is written locally, directly in the code of the webpage.
-**3. Dynamically in the DOM** 
+** 3. Dynamically in the DOM** 
 This method uses a JS script to inject a <script> element dynamically in the DOM. It's what Google Analytics API does, and you'll probably never use it, but it's good to know how it works anyway.
-**4. On event attributes of the elements in your webpage** 
+** 4. On event attributes of the elements in your webpage** 
 For example, <button onclick="alert('Yay')">Button</button>. I'm only introducing this to you because it's still used in web sites older than your grandma. Don't use it yourself.
 ## 2. Node.JS 
 - basically, server-side JavaScript. 
@@ -49,7 +49,7 @@ The idea behind it is pretty clever: functions that are called when certain thin
 you don't trust me, trust your own brain when you gaze upon the clusterfuck you've written.
 
 Now that you know where you can actually use JS, let's learn a few things about the language itself.
-1. Variable declaration 
+## 1. Variable declaration 
 I seriously hope you know what a variable is. Good. JavaScript is a dynamically typed language which, in layman's terms, means that you can store anything into anything. You can declare a variable with var keyword.
 _Example:_
 _var data = 1;_
@@ -83,6 +83,8 @@ The syntax is:
 _(function(){_
 _//Code goes here_
 _})();_
+
+## 2. Data types
 The code in the function is executed immediately, and thanks to the function scope any
 variables are local and not exposed to the global namespace.
 JavaScript has the following data types:
