@@ -26,18 +26,27 @@ To open the Git Shell right click the project and select Open Git Shell like in 
 ![](http://i.imgur.com/bcLZQxr.png)
 
 Then in Git Shell you will want to type the following commands one by one.
-`git checkout master
-git pull origin master
-git merge [put_branch_name_here]
-git push origin master`
+
+`git checkout master`
+
+`git pull origin master`
+
+`git merge [put_branch_name_here]`
+
+`git push origin master`
 
 Now there might be some conflicts between your code and the **Main code**. To solve them look in the files with conflicts for something like:
 
-`<<<<<<< HEAD
-nine
-=======
-eight
->>>>>>> branch-a`
+<code> <<<<<<< HEAD </code>
+
+<code> nine </code>
+
+<code> ======= </code>
+
+<code> eight </code>
+
+<code> >>>>>>> branch-a </code>
+
 
 This means Main branch code vs your code. Here you should do what do you think it's best in order to merge the code. And remove the <<<<<<< Head  ====== and >>>>>>>>>> branch-a. In this case you would probably want to put the eight before the nine and remove the Git Marks. 
 Once you are done you are ready to submit your code to master by executing the commands in Git Shell.
@@ -46,9 +55,12 @@ Once you are done you are ready to submit your code to master by executing the c
 
 You do it from the Git Shell with the following commands
 
-`git checkout master
-git log ..test # if you're curious
-git merge test
-git push`
+`git checkout master`
+
+`git log ..test # if you're curious`
+
+`git merge test`
+
+`git push`
 
 I learned the commands for Git Shell from [StackOverflow](http://stackoverflow.com/questions/5601931/best-and-safest-way-to-merge-a-git-branch-into-master)
