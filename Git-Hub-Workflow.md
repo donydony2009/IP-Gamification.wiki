@@ -57,10 +57,12 @@ You do it from the Git Shell with the following commands
 
 `git checkout master`
 
-`git log ..test # if you're curious`
+`git pull`
 
-`git merge test`
+`git checkout test`
 
-`git push`
+`git log master.. # if you're curious`
+
+`git merge origin/test # to update your local test from the fetch in the pull earlier`
 
 I learned the commands for Git Shell from [StackOverflow](http://stackoverflow.com/questions/5601931/best-and-safest-way-to-merge-a-git-branch-into-master)
